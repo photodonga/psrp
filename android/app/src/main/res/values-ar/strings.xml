@@ -349,8 +349,8 @@
     <string name="preferences_category_title_about">حول التطبيق</string>
     <string name="preferences_about_version">الإصدار %s · مجاني ومفتوح المصدر بموجب ترخيص AGPL-3.0</string>
     <string name="preferences_about_source_title">الشيفرة المصدرية</string>
-    <string name="preferences_about_credits_title">مبني على Chiaki</string>
-    <string name="preferences_about_credits_summary">مبني على Chiaki من Florian Märkl، وchiaki-ng من Street Pea، ونسخة Android من SalamiTheMan، مع جميع المساهمين فيها. تطبيق PSRP غير تابع لشركة Sony Interactive Entertainment.</string>
+    <string name="preferences_about_credits_title">مبني على Momiji وChiaki</string>
+    <string name="preferences_about_credits_summary">مبني على Momiji، المبني على Chiaki من Florian Märkl، وchiaki-ng من Street Pea، ونسخة Android من SalamiTheMan، مع جميع المساهمين فيها. تطبيق PSRP غير تابع لشركة Sony Interactive Entertainment.</string>
 
     <!-- Why a console can't be found or a stream ended -->
     <string name="help_title_console_busy">جهاز الألعاب مشغول</string>

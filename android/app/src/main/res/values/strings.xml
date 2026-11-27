@@ -371,8 +371,8 @@
     <string name="preferences_about_version">Version %s · Free and open source under the AGPL-3.0 license</string>
     <string name="preferences_about_source_title">Source code</string>
     <string name="preferences_about_source_summary" translatable="false">github.com/photodonga/psrp</string>
-    <string name="preferences_about_credits_title">Based on Chiaki</string>
-    <string name="preferences_about_credits_summary">Built on Chiaki by Florian Märkl, chiaki-ng by Street Pea and the Android version by SalamiTheMan, with all their contributors. PSRP is not affiliated with Sony Interactive Entertainment.</string>
+    <string name="preferences_about_credits_title">Based on Momiji and Chiaki</string>
+    <string name="preferences_about_credits_summary">Based on Momiji, which is built on Chiaki by Florian Märkl, chiaki-ng by Street Pea and the Android version by SalamiTheMan, with all their contributors. PSRP is not affiliated with Sony Interactive Entertainment.</string>
 
     <!-- Don't localize these -->
     <string name="preferences_discovery_enabled_key" translatable="false">discovery_enabled</string>
