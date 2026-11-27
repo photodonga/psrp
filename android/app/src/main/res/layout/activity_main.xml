@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout" android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="48dp" app:title="@string/rough_title" />
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="8dp">
+            <Button android:id="@+id/registerButton" android:backgroundTint="@color/retro_blue" android:textColor="#FFFFFF" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_register" />
+            <Button android:id="@+id/searchButton" android:backgroundTint="@color/retro_green" android:textColor="#FFFFFF" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_search" />
+            <Button android:id="@+id/manualButton" android:backgroundTint="@color/retro_yellow" android:textColor="#25282D" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_manual" />
+            <Button android:id="@+id/signInButton" android:backgroundTint="@color/retro_red" android:textColor="#FFFFFF" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_sign_in" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="8dp">
+            <Button android:id="@+id/inputModeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_gamepad" />
+            <Button android:id="@+id/inputTestButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_input_test" />
+            <Button android:id="@+id/devicesButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_devices" />
+            <Button android:id="@+id/settingsButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_settings" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <TextView android:id="@+id/consoleStatusTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="12dp" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/hostsRecyclerView" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="8dp" android:clipToPadding="false" />
+        <LinearLayout android:id="@+id/emptyInfoLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="12dp">
+            <ImageView android:id="@+id/emptyInfoImageView" android:layout_width="1dp" android:layout_height="1dp" android:visibility="gone" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_empty" android:gravity="center" />
+            <TextView android:id="@+id/emptyInfoTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" />
+            <Button android:id="@+id/emptyDiscoverButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_search" android:visibility="gone" />
+            <Button android:id="@+id/emptyInternetPlayButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rough_sign_in" android:visibility="gone" />
+            <Button android:id="@+id/emptyHelpButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/help_not_found_action" />
+        </LinearLayout>
+    </FrameLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:text="@string/rough_hint" android:textSize="12sp" />
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@+id/floatingActionButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" android:text="@string/action_add_console" />
+</LinearLayout>
